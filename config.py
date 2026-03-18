@@ -1,3 +1,7 @@
+"""Gets sensistive infro from .env and stores in a dictionary
+So as to connect to postgres database
+"""
+
 from dotenv import load_dotenv
 import os
 load_dotenv()

@@ -1,10 +1,15 @@
+# This file handles pulling crypto data from CoinMarketCap API.
+
 from requests import Request, Session
 from requests.exceptions import ConnectionError, Timeout, TooManyRedirects
 import json
 import io
 import csv
+from dotenv import load_dotenv
+import os
 
 def get_data():
+    load_dotenv()
     url = 'https://pro-api.coinmarketcap.com/v1/cryptocurrency/listings/latest'
     parameters = {
     'start':'1',
@@ -13,7 +18,7 @@ def get_data():
     }
     headers = {
     'Accepts': 'application/json',
-    'X-CMC_PRO_API_KEY': '5254aacb2b374506957008723f22c00c',
+    'X-CMC_PRO_API_KEY': os.getenv("API_KEY"),
     }
 
     session = Session()

@@ -1,3 +1,5 @@
+# This file contains the function to connect to the PostgreSQL database using environment variables.
+
 from config import DB_CONFIG
 import psycopg2
 conn= psycopg2.connect(host=DB_CONFIG["host"],

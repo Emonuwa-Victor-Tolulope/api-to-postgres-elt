@@ -1,3 +1,4 @@
+#Loads data from api into postgres using a buffer and copy_expert.
 from src.connect import conn, cursor
 
 def load_data(buffer):
@@ -10,5 +11,5 @@ def load_data(buffer):
     conn.commit()
     cursor.execute("SELECT COUNT(*) FROM staging_crypto")
     after= cursor.fetchone()[0]
-    no_of_rows_loaded= (after - before)
+    no_of_rows_loaded= (after - before) #Gets the number of rows loaded into postgres
     return int(no_of_rows_loaded)
