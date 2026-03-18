@@ -1,0 +1,51 @@
+2026-03-17 16:22:52,596-INFO-Data extracted from API
+2026-03-17 16:22:52,621-ERROR-Exception: column "crypto_api_pipeline" does not exist
+LINE 4:                    ("crypto_api_pipeline",NOW(),"RUNNING")
+                            ^
+
+2026-03-17 16:24:17,234-INFO-Data extracted from API
+2026-03-17 16:24:17,255-INFO-Tracking loading started
+2026-03-17 16:24:17,266-ERROR-Exception: syntax error at or near "ON"
+LINE 3:             ON CONFLICT(name)
+                    ^
+
+2026-03-17 16:50:17,712-INFO-Data extracted from API
+2026-03-17 16:50:17,716-INFO-Tracking loading started
+2026-03-17 16:50:17,747-ERROR-Exception: duplicate key value violates unique constraint "staging_crypto_name_key"
+DETAIL:  Key (name)=(Phoenix) already exists.
+CONTEXT:  COPY staging_crypto, line 1299
+
+2026-03-17 16:56:51,953-INFO-Data extracted from API
+2026-03-17 16:56:51,960-INFO-Tracking loading started
+2026-03-17 16:56:51,973-ERROR-Exception: extra data after last expected column
+CONTEXT:  COPY staging_crypto, line 1705: "Blackrock, Inc. Tokenized Stock (Ondo),BLKon,2025-09-03T10:55:29.000Z,1762.3717661,963.8691754402994..."
+
+2026-03-17 17:18:41,683-ERROR-Exception: writer.writerow() takes exactly one argument (6 given)
+2026-03-17 17:21:16,111-ERROR-Exception: writer.writerow() takes exactly one argument (6 given)
+2026-03-17 17:21:54,903-ERROR-Exception: writer.writerow() takes exactly one argument (6 given)
+2026-03-17 17:23:15,271-ERROR-Exception: writer.writerow() takes exactly one argument (6 given)
+2026-03-17 17:24:16,907-INFO-Data extracted from API
+2026-03-17 17:24:16,920-INFO-Tracking loading started
+2026-03-17 17:24:16,963-INFO-5000 rows loaded into database
+2026-03-17 17:24:16,964-ERROR-Exception: track_end_pipeline() missing 2 required positional arguments: 'no_of_rows_loaded' and 'run_id'
+2026-03-17 17:27:15,088-INFO-Data extracted from API
+2026-03-17 17:27:15,095-INFO-Tracking loading started
+2026-03-17 17:27:15,137-INFO-5000 rows loaded into database
+2026-03-17 17:27:15,137-ERROR-Exception: track_end_pipeline() missing 2 required positional arguments: 'no_of_rows_loaded' and 'run_id'
+2026-03-17 17:28:44,822-INFO-Data extracted from API
+2026-03-17 17:28:44,835-INFO-Tracking loading started
+2026-03-17 17:28:44,886-INFO-5000 rows loaded into database
+2026-03-17 17:28:44,886-ERROR-Exception: cursor already closed
+2026-03-17 17:36:50,268-INFO-Data extracted from API
+2026-03-17 17:36:50,268-INFO-Tracking loading started
+2026-03-17 17:36:50,320-INFO-5000 rows loaded into database
+2026-03-17 17:36:50,320-ERROR-Exception: connection already closed
+2026-03-17 17:40:59,202-INFO-Data extracted from API
+2026-03-17 17:40:59,223-INFO-Tracking loading started
+2026-03-17 17:40:59,275-INFO-5000 rows loaded into database
+2026-03-17 17:40:59,275-ERROR-Exception: connection already closed
+2026-03-17 17:59:01,367-INFO-Data extracted from API
+2026-03-17 17:59:01,386-INFO-Tracking loading started
+2026-03-17 17:59:01,431-INFO-5000 rows loaded into database
+2026-03-17 17:59:01,442-INFO-Tracking loading ended
+2026-03-17 17:59:01,442-INFO-Pipeline executed successfully
